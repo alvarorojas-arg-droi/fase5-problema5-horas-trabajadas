@@ -4,6 +4,13 @@
 
 Solución en Python que utiliza una matriz con cuatro recursos. Para cada recurso calcula la suma de las horas de lunes a viernes y clasifica la jornada como **Sobretiempo** cuando el total es mayor a 40 horas, o **Horario estándar** cuando no supera ese valor.
 
+Resultados esperados
+Recurso	Total semanal	Clasificación
+Andrea	40 horas	Horario estándar
+Brayan	42 horas	Sobretiempo
+Carlos	39 horas	Horario estándar
+Diana	42 horas	Sobretiempo
+
 ## Ejecución
 
 ```bash
